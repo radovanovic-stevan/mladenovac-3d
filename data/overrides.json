@@ -1,0 +1,198 @@
+{
+  "_about": "Hand-tuned buildings, keyed by OSM way id. Kralja Petra Prvog between Vojvode Putnika and Janka Katica, matched to Street View reference footage (Aug 2026). Fields: h wall height (m), r roof (pitched|flat), rise roof rise, col wall colour, plinth, shop (shopfronts on the street side), sign (sign colours), awn awning colour, awnD awning depth, balc balconies, stripes vertical pilaster colour, cornice colour, dorm dormer count, front street name the facade faces. slope roof pitch (rise per metre), roofc roof tile colour.",
+  "1009367200": {
+    "note": "Old corner house at Vojvode Putnika: one storey, steep tiled hip roof with dormers, blue-grey plinth",
+    "h": 4.4,
+    "r": "pitched",
+    "rise": 4.6,
+    "col": "#efe9dc",
+    "plinth": "#5f6f82",
+    "shop": true,
+    "sign": [
+      "#c9353f",
+      "#d84a6a",
+      "#e9e4da"
+    ],
+    "dorm": 2,
+    "slope": 1.15,
+    "roofc": "#93462f"
+  },
+  "1022082607": {
+    "note": "Low shop row, 'second hand shop'",
+    "h": 4.6,
+    "r": "pitched",
+    "rise": 2.4,
+    "col": "#e7ddcf",
+    "shop": true,
+    "sign": [
+      "#d23a5a",
+      "#c9353f"
+    ]
+  },
+  "1022082606": {
+    "note": "Low shop row",
+    "h": 4.4,
+    "r": "pitched",
+    "rise": 2.2,
+    "col": "#d9d0c3",
+    "shop": true,
+    "sign": [
+      "#1f5fa8"
+    ]
+  },
+  "1009719170": {
+    "note": "No. 175: long 6-level block with cafes, awnings",
+    "h": 18.6,
+    "r": "flat",
+    "col": "#e4cfb6",
+    "shop": true,
+    "sign": [
+      "#2b2b2b",
+      "#1f5fa8"
+    ],
+    "awn": "#6d5040",
+    "awnD": 3.2,
+    "balc": true
+  },
+  "1009719169": {
+    "note": "Same block, cafe terrace with thuja hedge",
+    "h": 18.6,
+    "r": "flat",
+    "col": "#e9d7c0",
+    "shop": true,
+    "sign": [
+      "#3a3a3a",
+      "#e9e4da"
+    ],
+    "awn": "#e8e1cf",
+    "awnD": 3.2,
+    "balc": true
+  },
+  "1009719165": {
+    "note": "Same block, continued",
+    "h": 18.6,
+    "r": "flat",
+    "col": "#dcc6aa",
+    "shop": true,
+    "sign": [
+      "#c9353f",
+      "#2f8a4c"
+    ],
+    "balc": true
+  },
+  "1009679755": {
+    "note": "White 4-storey block with balconies, cafe with pink umbrellas in front",
+    "h": 13.6,
+    "r": "flat",
+    "col": "#f0efea",
+    "shop": true,
+    "sign": [
+      "#e9e4da",
+      "#d23a5a"
+    ],
+    "balc": true
+  },
+  "1009719160": {
+    "note": "Single-storey shop",
+    "h": 4.6,
+    "r": "pitched",
+    "rise": 2.0,
+    "col": "#e6e2d8",
+    "shop": true,
+    "sign": [
+      "#e0a21b"
+    ]
+  },
+  "1009719159": {
+    "note": "White 3-storey with fashion shop",
+    "h": 10.6,
+    "r": "flat",
+    "col": "#f1f0eb",
+    "shop": true,
+    "sign": [
+      "#7a2e6b",
+      "#e9e4da"
+    ],
+    "balc": true
+  },
+  "1009719158": {
+    "note": "No. 224: cream 2-storey, red hip roof with dormers",
+    "h": 7.6,
+    "r": "pitched",
+    "rise": 3.4,
+    "col": "#efe3c9",
+    "shop": true,
+    "sign": [
+      "#c9353f",
+      "#1f5fa8"
+    ],
+    "dorm": 3,
+    "slope": 1.0,
+    "roofc": "#9d4a35"
+  },
+  "1009719157": {
+    "note": "3-storey with shops",
+    "h": 10.4,
+    "r": "flat",
+    "col": "#e7e2d7",
+    "shop": true,
+    "sign": [
+      "#2f8a4c"
+    ]
+  },
+  "1009719161": {
+    "note": "Ornate ochre-yellow 2-storey with heavy cornice",
+    "h": 9.2,
+    "r": "flat",
+    "col": "#d8bf66",
+    "cornice": "#f0e6c4",
+    "shop": true,
+    "sign": [
+      "#3a3a3a"
+    ]
+  },
+  "1011432405": {
+    "note": "No. 201: white block with red pilaster stripes past Janka Katica",
+    "h": 21.4,
+    "r": "flat",
+    "col": "#f2efe9",
+    "stripes": "#b4473b",
+    "shop": true,
+    "sign": [
+      "#e0a21b",
+      "#1f5fa8"
+    ],
+    "balc": true
+  },
+  "1011432404": {
+    "note": "No. 205: same block",
+    "h": 21.4,
+    "r": "flat",
+    "col": "#f2efe9",
+    "stripes": "#b4473b",
+    "shop": true,
+    "sign": [
+      "#c9353f"
+    ],
+    "balc": true
+  },
+  "1009679756": {
+    "note": "Gabled 2-storey houses at Janka Katica",
+    "h": 6.8,
+    "r": "pitched",
+    "rise": 3.0,
+    "col": "#d9c6a5",
+    "shop": true,
+    "sign": [
+      "#2f8a4c",
+      "#c9353f"
+    ]
+  },
+  "1009723981": {
+    "note": "The 13-storey tower visible down the street axis",
+    "h": 39.4,
+    "r": "flat",
+    "col": "#e4e0d8",
+    "balc": false
+  }
+}

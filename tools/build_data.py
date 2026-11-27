@@ -164,6 +164,8 @@ def best_name(t):
     return t.get("name:sr") or t.get("name") or t.get("name:sr-Latn")
 
 
+OVR_PATH = os.path.join(ROOT, "data", "overrides.json")
+OVERRIDES = {k: v for k, v in json.load(open(OVR_PATH)).items() if not k.startswith("_")} if os.path.exists(OVR_PATH) else {}
 buildings, labels = [], []
 used_building_ways = set()
 for wid, (pts, t, closed) in ways.items():
@@ -182,10 +184,16 @@ for wid, (pts, t, closed) in ways.items():
     h, roof, kind = building_spec(wid, t, area)
     if t.get("building") == "construction":
         kind = "construction"
-    rec = {"p": flat(pts), "h": h, "r": roof, "k": kind, "s": round(hsh(wid + "c"), 3)}
+    rec = {"id": int(wid), "p": flat(pts), "h": h, "r": roof, "k": kind, "s": round(hsh(wid + "c"), 3)}
     nm = best_name(t)
     if nm:
         rec["n"] = nm
+    ov = OVERRIDES.get(wid)
+    if ov:
+        rec.update({k: v for k, v in ov.items() if k != "note"})
+        rec["front"] = ov.get("front", "Краља Петра првог")
+        if "col" in ov and "h" in ov and ov["h"] > 8:
+            rec["k"] = "block" if rec["r"] == "flat" else rec["k"]
     buildings.append(rec)
     used_building_ways.add(wid)
 

@@ -9,6 +9,9 @@ Walk (WASD + mouse, Shift to run, Space to jump), fly over the rooftops (F), or 
 - `data/map.osm` – OSM export (bbox 44.4325,20.6840 → 44.4445,20.7040)
 - `tools/build_data.py` – converts OSM + Terrarium elevation tiles → `web/city.json`
   (`python3 -I tools/build_data.py`)
+- `data/overrides.json` – hand-tuned buildings keyed by OSM way id (heights, colours, shopfronts, balconies, roofs).
+  Kralja Petra Prvog from the Vojvode Putnika corner to the park is dressed to match Street View reference:
+  cobbles, red pavers, kerbs, street trees, café terraces, the 1912–1918 memorial, parked cars (`buildKraljaPetra` in `web/main.js`).
 - `web/` – the game (Three.js 0.160 from jsDelivr). Run locally:
   `cd web && python3 -m http.server 8765` → http://localhost:8765
   `?shot=x,z,yaw,pitch,altitude` skips the intro (used for screenshots).
